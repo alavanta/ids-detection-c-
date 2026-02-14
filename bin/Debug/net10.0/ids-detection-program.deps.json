@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ids-detection-program/1.0.0": {
+        "runtime": {
+          "ids-detection-program.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ids-detection-program/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

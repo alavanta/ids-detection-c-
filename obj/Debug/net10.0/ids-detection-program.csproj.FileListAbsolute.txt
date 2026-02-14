@@ -1,0 +1,14 @@
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/bin/Debug/net10.0/ids-detection-program
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/bin/Debug/net10.0/ids-detection-program.deps.json
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/bin/Debug/net10.0/ids-detection-program.runtimeconfig.json
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/bin/Debug/net10.0/ids-detection-program.dll
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/bin/Debug/net10.0/ids-detection-program.pdb
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/obj/Debug/net10.0/ids-detection-program.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/obj/Debug/net10.0/ids-detection-program.AssemblyInfoInputs.cache
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/obj/Debug/net10.0/ids-detection-program.AssemblyInfo.cs
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/obj/Debug/net10.0/ids-detection-program.csproj.CoreCompileInputs.cache
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/obj/Debug/net10.0/ids-detection-program.dll
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/obj/Debug/net10.0/refint/ids-detection-program.dll
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/obj/Debug/net10.0/ids-detection-program.pdb
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/obj/Debug/net10.0/ids-detection-program.genruntimeconfig.cache
+/Users/alavanta/projects/college/pemrog-lanjut/ids-detection-program/obj/Debug/net10.0/ref/ids-detection-program.dll
